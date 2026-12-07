@@ -1,0 +1,544 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="Discover quality footwear at HiTec Shoes. Explore stylish, comfortable and affordable shoes for every step. Visit our stores in Minuwangoda and Hettipola, Sri Lanka.">
+
+  <meta name="keywords" content="HiTec Shoes, shoes Sri Lanka, footwear Minuwangoda, shoes Hettipola, running shoes, casual shoes, sports shoes">
+
+  <meta name="author" content="HiTec Shoes">
+
+  <title>HiTec Shoes | Step Into Comfort. Walk With Confidence.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Announcement -->
+  <div class="announcement">
+    DISCOVER YOUR PERFECT PAIR AT HITEC SHOES
+    <span>›</span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+
+    <a class="logo" href="#" aria-label="HiTec Shoes home">
+      HITEC <span>SHOES</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#products" data-filter="all">New Arrivals</a>
+      <a href="#products" data-filter="running">Sports</a>
+      <a href="#products" data-filter="lifestyle">Casual</a>
+      <a href="#products" data-filter="training">Training</a>
+      <a href="#categories">Collections</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="search-toggle" aria-label="Search">⌕</button>
+      <button class="icon-btn" aria-label="Account" id="account-btn">♙</button>
+      <button class="icon-btn" id="wishlist-toggle" aria-label="Wishlist">♡</button>
+      <button class="icon-btn bag-btn" id="cart-toggle" aria-label="Shopping bag">
+        ▢<span class="count" id="cart-count">0</span>
+      </button>
+    </div>
+
+  </header>
+
+  <!-- Search -->
+  <div class="search-panel" id="search-panel">
+    <input id="search-input" type="search"
+      placeholder="Search shoes, collections..."
+      aria-label="Search products">
+    <button id="search-close" aria-label="Close search">✕</button>
+  </div>
+
+  <main>
+
+    <!-- Premium Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span></span> FIND YOUR NEXT FAVOURITE PAIR</p>
+        <p class="eyebrow">HITEC SHOES · FOOTWEAR COLLECTION</p>
+        <h1>MAKE EVERY<br><em>STEP</em> COUNT.</h1>
+        <p class="hero-desc">
+          From everyday essentials to active-day favourites,
+          discover footwear that brings comfort, confidence
+          and personal style together.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#products" data-filter="all">
+            EXPLORE THE COLLECTION <span>↗</span>
+          </a>
+          <a class="hero-secondary" href="#stores">FIND A STORE <span>→</span></a>
+        </div>
+        <div class="hero-benefits">
+          <span><b>01</b> Everyday comfort</span>
+          <span><b>02</b> Styles for every day</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img
+          src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1800&q=90"
+          alt="Premium contemporary sneaker footwear"
+          fetchpriority="high">
+        <div class="hero-image-shade"></div>
+        <div class="hero-image-label">
+          <span>THE RIGHT PAIR</span>
+          <strong>FOR EVERY<br>JOURNEY.</strong>
+          <small>DISCOVER HITEC SHOES</small>
+        </div>
+        <div class="hero-image-index"><span>H</span> / 01</div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section categories" id="categories">
+
+      <div class="section-heading">
+
+        <div>
+          <p class="eyebrow">EXPLORE HITEC</p>
+          <h2>Find Your Perfect Pair</h2>
+        </div>
+
+        <a href="#products" class="view-all">View All →</a>
+
+      </div>
+
+      <div class="category-grid">
+
+        <a class="category-card" href="#products" data-filter="running">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=650&q=80" alt="Sports footwear">
+          <span>Sports Shoes →</span>
+        </a>
+
+        <a class="category-card" href="#products" data-filter="lifestyle">
+          <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=650&q=80" alt="Casual footwear">
+          <span>Casual Shoes →</span>
+        </a>
+
+        <a class="category-card" href="#products" data-filter="training">
+          <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=650&q=80" alt="Training footwear">
+          <span>Training Shoes →</span>
+        </a>
+
+        <a class="category-card" href="#products" data-filter="lifestyle">
+          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=650&q=80" alt="Everyday shoes">
+          <span>Everyday Wear →</span>
+        </a>
+
+        <a class="category-card" href="#products" data-filter="all">
+          <img src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=650&q=80" alt="Footwear collection">
+          <span>All Collections →</span>
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- Products -->
+    <section class="section products-section" id="products">
+
+      <div class="section-heading">
+
+        <div>
+          <p class="eyebrow">OUR FOOTWEAR COLLECTION</p>
+          <h2 id="product-heading">Popular Collections</h2>
+        </div>
+
+        <a href="#products" class="view-all" id="show-all">View All →</a>
+
+      </div>
+
+      <div class="product-grid" id="product-grid"></div>
+
+      <p class="empty-state" id="empty-state" hidden>
+        No products match your search.
+      </p>
+
+    </section>
+
+    <!-- About HiTec -->
+    <section class="story">
+
+      <div class="story-image">
+
+        <img
+          src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=1200&q=85"
+          alt="Active lifestyle and comfortable footwear">
+
+        <div class="story-copy">
+
+          <p class="eyebrow">GET TO KNOW US</p>
+
+          <h2>
+            More Than<br>
+            Just Shoes
+          </h2>
+
+          <p>
+            At HiTec Shoes, we believe every journey deserves
+            the right footwear. Our goal is to bring you a
+            collection of stylish, comfortable and quality
+            footwear for everyday life.
+
+            From sports and casual wear to everyday essentials,
+            we help you find shoes that match your lifestyle
+            and personality.
+
+            With stores in Minuwangoda and Hettipola,
+            we are committed to making your footwear shopping
+            experience simple, convenient and enjoyable.
+
+            At HiTec Shoes, every step matters.
+          </p>
+
+          <a href="#contact" class="outline-btn">
+            GET IN TOUCH →
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- Brand Values -->
+      <div class="values" id="values">
+
+        <article>
+          <span class="value-icon">♧</span>
+          <h3>Everyday Comfort</h3>
+          <p>Footwear designed to keep you comfortable throughout your day.</p>
+        </article>
+
+        <article>
+          <span class="value-icon">♧</span>
+          <h3>Modern Style</h3>
+          <p>Discover fashionable footwear that matches your personality.</p>
+        </article>
+
+        <article>
+          <span class="value-icon">♢</span>
+          <h3>Quality Selection</h3>
+          <p>Explore footwear selected with quality and value in mind.</p>
+        </article>
+
+        <article>
+          <span class="value-icon">♧</span>
+          <h3>Customer Care</h3>
+          <p>Friendly assistance to help you find your perfect pair.</p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WE ARE HERE TO HELP</p>
+          <h2>Let's Find Your Perfect Pair</h2>
+        </div>
+      </div>
+
+      <p>
+        Have questions about our footwear, available sizes,
+        product availability or delivery? Our team is ready
+        to assist you.
+      </p>
+
+      <p>We aim to reply within hours.</p>
+
+      <div class="contact-details">
+
+        <p>📞 <a href="tel:+94112345678">+94 112 345 678</a></p>
+
+        <p>📧 <a href="mailto:hello@hitecshoes.lk">hello@hitecshoes.lk</a></p>
+
+        <p>
+          💬 WhatsApp:
+          <a href="https://wa.me/94775554321" target="_blank" rel="noopener">
+            +94 77 555 4321
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- Stores -->
+    <section class="section" id="stores">
+
+      <div class="section-heading">
+
+        <div>
+          <p class="eyebrow">VISIT US</p>
+          <h2>Find Your Nearest Store</h2>
+        </div>
+
+      </div>
+
+      <p class="stores-intro">Two convenient locations, one welcoming HiTec experience. Visit the store nearest to you and let us help you find your perfect pair.</p>
+
+      <div class="store-grid">
+        <article class="store-card store-card-featured">
+          <div class="store-card-top">
+            <span class="store-number">01</span>
+            <span class="store-status"><i></i> HEAD OFFICE</span>
+          </div>
+          <div class="store-card-title">
+            <p class="eyebrow">WESTERN PROVINCE</p>
+            <h2>Minuwangoda<span>.</span></h2>
+            <p class="store-tagline">Your HiTec destination in town.</p>
+          </div>
+          <div class="store-details">
+            <div class="store-detail">
+              <span class="store-detail-icon">⌖</span>
+              <div><small>FIND US</small><p>Main Street, Minuwangoda, Western Province, Sri Lanka</p></div>
+            </div>
+            <div class="store-detail">
+              <span class="store-detail-icon">◷</span>
+              <div><small>OPENING HOURS</small><p>Mon – Sat: 8:30 AM – 7:00 PM<br>Sunday: 10:00 AM – 5:00 PM</p></div>
+            </div>
+            <div class="store-detail">
+              <span class="store-detail-icon">☎</span>
+              <div><small>CALL THE STORE</small><p><a href="tel:+94771234567">+94 77 123 4567</a></p></div>
+            </div>
+            <div class="store-detail">
+              <span class="store-detail-icon">✉</span>
+              <div><small>EMAIL</small><p><a href="mailto:info@hitec.lk">info@hitec.lk</a></p></div>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Minuwangoda+Sri+Lanka" target="_blank" rel="noopener" class="store-directions">
+            GET DIRECTIONS <span>↗</span>
+          </a>
+        </article>
+
+        <article class="store-card">
+          <div class="store-card-top">
+            <span class="store-number">02</span>
+            <span class="store-status"><i></i> OUR BRANCH</span>
+          </div>
+          <div class="store-card-title">
+            <p class="eyebrow">NORTH WESTERN PROVINCE</p>
+            <h2>Hettipola<span>.</span></h2>
+            <p class="store-tagline">Find your everyday favourites here.</p>
+          </div>
+          <div class="store-details">
+            <div class="store-detail">
+              <span class="store-detail-icon">⌖</span>
+              <div><small>FIND US</small><p>Kurunegala Road, Hettipola Town, Sri Lanka</p></div>
+            </div>
+            <div class="store-detail">
+              <span class="store-detail-icon">◷</span>
+              <div><small>OPENING HOURS</small><p>Mon – Sat: 9:00 AM – 7:00 PM<br>Sunday: 9:30 AM – 5:00 PM</p></div>
+            </div>
+            <div class="store-detail">
+              <span class="store-detail-icon">☎</span>
+              <div><small>CALL THE STORE</small><p><a href="tel:+94662345678">+94 66 234 5678</a></p></div>
+            </div>
+            <div class="store-detail">
+              <span class="store-detail-icon">✉</span>
+              <div><small>EMAIL</small><p><a href="mailto:hettipola@hitec.lk">hettipola@hitec.lk</a></p></div>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Hettipola+Sri+Lanka" target="_blank" rel="noopener" class="store-directions">
+            GET DIRECTIONS <span>↗</span>
+          </a>
+        </article>
+      </div>
+
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+      <div>
+
+        <p class="eyebrow">STAY CONNECTED WITH HITEC</p>
+
+        <h2>Step Into Something New</h2>
+
+        <p>
+          Be the first to discover new arrivals, latest
+          collections, special promotions and updates
+          from HiTec Shoes.
+        </p>
+
+      </div>
+
+      <form id="newsletter-form">
+
+        <input
+          type="email"
+          placeholder="Your email address"
+          required
+          aria-label="Your email address">
+
+        <button type="submit">SUBSCRIBE →</button>
+
+      </form>
+
+      <p class="newsletter-message" id="newsletter-message" aria-live="polite"></p>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+
+    <div class="footer-main">
+
+      <div class="footer-brand">
+
+        <a class="logo" href="#">HITEC <span>SHOES</span></a>
+
+        <p>
+          Step Into Comfort.<br>
+          Walk With Confidence.
+        </p>
+
+        <div class="socials">
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="TikTok">♪</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <a href="#products" data-filter="all">New Arrivals</a>
+        <a href="#products" data-filter="running">Sports Shoes</a>
+        <a href="#products" data-filter="lifestyle">Casual Shoes</a>
+        <a href="#products" data-filter="training">Training Shoes</a>
+        <a href="#categories">Collections</a>
+      </div>
+
+      <div>
+        <h4>Customer Support</h4>
+        <a href="#contact">Contact Us</a>
+        <a href="#stores">Store Locations</a>
+        <a href="#footer">FAQs</a>
+        <a href="#footer">Shipping & Returns</a>
+        <a href="#footer">Size Guide</a>
+      </div>
+
+      <div>
+        <h4>About HiTec</h4>
+        <a href="#values">Our Story</a>
+        <a href="#values">Why Choose Us</a>
+        <a href="#stores">Our Stores</a>
+        <a href="#contact">Get In Touch</a>
+      </div>
+
+      <div class="footer-signup">
+
+        <h4>Stay in the loop</h4>
+
+        <p>
+          Get the latest news, footwear collections
+          and exclusive offers.
+        </p>
+
+        <form id="footer-form">
+
+          <input
+            type="email"
+            placeholder="Email address"
+            required
+            aria-label="Footer email">
+
+          <button aria-label="Subscribe">→</button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <span>
+        © 2026 HiTec Shoes · Minuwangoda & Hettipola, Sri Lanka
+      </span>
+
+      <div>
+        <a href="#footer">Privacy Policy</a>
+        <a href="#footer">Terms of Service</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <span class="payments">SRI LANKA</span>
+
+    </div>
+
+  </footer>
+
+  <!-- Cart Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+
+    <div class="drawer-head">
+      <h2>Your Bag <span id="drawer-count">(0)</span></h2>
+      <button class="close-drawer" aria-label="Close cart">✕</button>
+    </div>
+
+    <div id="cart-items" class="drawer-content">
+      <p class="cart-empty">Your bag is empty. Discover your perfect pair at HiTec Shoes.</p>
+    </div>
+
+    <div class="drawer-foot">
+
+      <div class="subtotal">
+        <span>Subtotal</span>
+        <strong id="subtotal">$0.00</strong>
+      </div>
+
+      <p>Shipping and taxes calculated at checkout.</p>
+
+      <button class="checkout-btn" id="checkout-btn">
+        CHECKOUT →
+      </button>
+
+    </div>
+
+  </aside>
+
+  <!-- Wishlist -->
+  <aside class="drawer" id="wishlist-drawer" aria-label="Wishlist" aria-hidden="true">
+
+    <div class="drawer-head">
+      <h2>Your Wishlist</h2>
+      <button class="close-drawer" aria-label="Close wishlist">✕</button>
+    </div>
+
+    <div id="wishlist-items" class="drawer-content">
+      <p class="cart-empty">Save your favourite footwear here.</p>
+    </div>
+
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
