@@ -399,97 +399,162 @@
 
   </main>
 
-  <!-- Footer -->
-  <footer class="footer" id="footer">
+ 
+<!-- Footer -->
+<footer class="footer" id="footer">
 
-    <div class="footer-main">
+  <div class="footer-main">
 
-      <div class="footer-brand">
+    <!-- Brand -->
+    <div class="footer-brand">
 
-        <a class="logo" href="#">HITEC <span>SHOES</span></a>
+      <a class="logo" href="#">HITEC <span>SHOES</span></a>
 
-        <p>
-          Step Into Comfort.<br>
-          Walk With Confidence.
-        </p>
+      <p>
+        Step Into Comfort.<br>
+        Walk With Confidence.
+      </p>
 
-        <div class="socials">
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="TikTok">♪</a>
-          <a href="#" aria-label="Facebook">f</a>
-          <a href="#" aria-label="YouTube">▶</a>
-        </div>
-
-      </div>
-
-      <div>
-        <h4>Shop</h4>
-        <a href="#products" data-filter="all">New Arrivals</a>
-        <a href="#products" data-filter="running">Sports Shoes</a>
-        <a href="#products" data-filter="lifestyle">Casual Shoes</a>
-        <a href="#products" data-filter="training">Training Shoes</a>
-        <a href="#categories">Collections</a>
-      </div>
-
-      <div>
-        <h4>Customer Support</h4>
-        <a href="#contact">Contact Us</a>
-        <a href="#stores">Store Locations</a>
-        <a href="#footer">FAQs</a>
-        <a href="#footer">Shipping & Returns</a>
-        <a href="#footer">Size Guide</a>
-      </div>
-
-      <div>
-        <h4>About HiTec</h4>
-        <a href="#values">Our Story</a>
-        <a href="#values">Why Choose Us</a>
-        <a href="#stores">Our Stores</a>
-        <a href="#contact">Get In Touch</a>
-      </div>
-
-      <div class="footer-signup">
-
-        <h4>Stay in the loop</h4>
-
-        <p>
-          Get the latest news, footwear collections
-          and exclusive offers.
-        </p>
-
-        <form id="footer-form">
-
-          <input
-            type="email"
-            placeholder="Email address"
-            required
-            aria-label="Footer email">
-
-          <button aria-label="Subscribe">→</button>
-
-        </form>
-
+      <div class="socials">
+        <a href="#" aria-label="Instagram">◎</a>
+        <a href="#" aria-label="TikTok">♪</a>
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="YouTube">▶</a>
       </div>
 
     </div>
 
-    <div class="footer-bottom">
+    <!-- Shop -->
+    <div>
+      <h4>Shop</h4>
+      <a href="#products" data-filter="all">New Arrivals</a>
+      <a href="#products" data-filter="running">Sports Shoes</a>
+      <a href="#products" data-filter="lifestyle">Casual Shoes</a>
+      <a href="#products" data-filter="training">Training Shoes</a>
+      <a href="#categories">Collections</a>
+    </div>
 
-      <span>
-        © 2026 HiTec Shoes · Minuwangoda & Hettipola, Sri Lanka
-      </span>
+    <!-- Customer Support -->
+    <div>
+      <h4>Customer Support</h4>
+      <a href="#contact">Contact Us</a>
+      <a href="#stores">Store Locations</a>
+      <a href="#footer">FAQs</a>
+      <a href="#footer">Shipping &amp; Returns</a>
+      <a href="#footer">Size Guide</a>
+    </div>
 
-      <div>
-        <a href="#footer">Privacy Policy</a>
-        <a href="#footer">Terms of Service</a>
-        <a href="#contact">Contact</a>
-      </div>
+    <!-- About -->
+    <div>
+      <h4>About HiTec</h4>
+      <a href="#values">Our Story</a>
+      <a href="#values">Why Choose Us</a>
+      <a href="#stores">Our Stores</a>
+      <a href="#contact">Get In Touch</a>
+    </div>
 
-      <span class="payments">SRI LANKA</span>
+    <!-- Newsletter -->
+    <div class="footer-signup">
+
+      <h4>Stay in the loop</h4>
+
+      <p>
+        Get the latest news, footwear collections
+        and exclusive offers.
+      </p>
+
+      <form id="footer-form">
+
+        <input
+          type="email"
+          placeholder="Email address"
+          required
+          aria-label="Footer email">
+
+        <button type="submit" aria-label="Subscribe">→</button>
+
+      </form>
 
     </div>
 
-  </footer>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+
+    <span>
+      © 2026 HiTec Shoes · Minuwangoda &amp; Hettipola, Sri Lanka
+    </span>
+
+    <div class="footer-links">
+      <a href="#footer">Privacy Policy</a>
+      <a href="#footer">Terms of Service</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <span class="payments">SRI LANKA</span>
+
+  </div>
+
+  <!-- Website Design Credit -->
+  <div class="footer-credit">
+
+    <span>Design by</span>
+
+    <a href="https://axyntra.lk/"
+       target="_blank"
+       rel="noopener noreferrer">
+      <strong>Axyntra Digital Solutions</strong>
+    </a>
+
+    <span class="credit-divider">|</span>
+
+    <a href="https://axyntra.lk/"
+       target="_blank"
+       rel="noopener noreferrer">
+      <strong>axyntra.lk</strong>
+    </a>
+
+  </div>
+
+</footer>
+
+<!-- Footer Credit Styling -->
+<style>
+.footer-credit {
+  text-align: center;
+  padding: 16px 15px 20px;
+  font-size: 13px;
+  color: #999;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer-credit a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-credit a:hover {
+  color: #f5a623;
+}
+
+.footer-credit strong {
+  font-weight: 700;
+}
+
+.footer-credit .credit-divider {
+  margin: 0 7px;
+  color: #777;
+}
+
+@media (max-width: 480px) {
+  .footer-credit {
+    font-size: 11px;
+    padding: 14px 8px 18px;
+  }
+}
+</style>
 
   <!-- Cart Overlay -->
   <div class="overlay" id="overlay"></div>
